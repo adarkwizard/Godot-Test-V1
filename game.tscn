@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dovqeeq55xryk"]
+
+[ext_resource type="Script" uid="uid://qja3cmd5k0t2" path="res://game.gd" id="1_80nbo"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_80nbo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
